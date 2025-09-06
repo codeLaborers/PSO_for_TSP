@@ -1,0 +1,14 @@
+#ifndef LOGGER_H
+#define LOGGER_H
+
+#include <iostream>
+
+using namespace std;
+
+class Logger
+{
+public:
+    void logIter(int it, double best);
+};
+
+#endif
